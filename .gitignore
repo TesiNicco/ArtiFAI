@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+
+# Xcode user data
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+
+# Build artifacts
+build/
+DerivedData/
+*.build/
+ArtiFAI.xcodeproj/
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# Fastlane / screenshots (if used)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# CocoaPods (if later added)
+Pods/
+
+# Carthage (if later added)
+Carthage/Build/
+
+# Editor
+.vscode/
+.idea/
+
+# Images
+ArtiFAI/met_images/
+ArtiFAI/wikimedia/
+20260106_Backup_ArtiFAI
+
+# Data
+ArtiFAI/6_curated_image_metadata.tsv
