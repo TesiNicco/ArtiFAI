@@ -90,8 +90,11 @@ Gameplay data is persisted in `UserDefaults`, including:
 Localized strings are centralized in `ArtiFAI/Services/L10n.swift`.
 Language preference (`it`/`en`) is managed by `SettingsViewModel`.
 
+## Privacy
+
+- See `PRIVACY.md` for the bilingual privacy policy (Italian and English).
+
 ## License
 
-All rights reserved.
-
-Copyright (c) 2026 Niccolo Tesi.
+- This project is released under a custom non-commercial license.
+- See `LICENSE.md` for terms and commercial licensing contact.
